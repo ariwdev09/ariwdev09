@@ -1,6 +1,6 @@
 # Ariel Baldeón
 
-Hago páginas web para negocios. Tu local cierra; tu página no.
+Hago páginas web para negocios: enciendo tu negocio en internet.
 
 **[Ver mi portafolio](https://ariwdev09.github.io/)**
 
