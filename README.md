@@ -1,26 +1,23 @@
-# Ariel Baldeón
+# Ariel Miguel Aldo Baldeón Macassi
 
-Hago páginas web para negocios: enciendo tu negocio en internet.
+Estudiante peruano de La Oroya, Junín. Hago robots, resuelvo problemas de matemática y me interesa la inteligencia artificial que ayuda a pensar mejor.
 
-**[Ver mi portafolio](https://ariwdev09.github.io/)**
+**[Portafolio](https://ariwdev09.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/ariel-baldeon-macassi/)** · **[Ninakuru](https://ninakuru.github.io/)**
 
-## Páginas web
+## Logros
 
-| Proyecto | Qué hace | Hecho con |
-|---|---|---|
-| [Forever Gym y Forever Dance](https://forevergymoroya.com) ([código](https://github.com/ariwdev09/pulso-gym-demo)) | Página y cuenta de socio con la rutina de cada semana | JavaScript, Supabase |
-| [Oxone Barbería](https://ariwdev09.github.io/barberia-oxone-demo/) ([código](https://github.com/ariwdev09/barberia-oxone-demo)) | Propuesta con reservas, tarjeta de visitas y panel del dueño | JavaScript |
-| [Hotel El Dorado](https://ariwdev09.github.io/hotel-el-dorado-demo/) ([código](https://github.com/ariwdev09/hotel-el-dorado-demo)) | Propuesta con reserva lista para WhatsApp | JavaScript, GSAP |
-| [Rooftop 164](https://ariwdev09.github.io/rooftop-164-demo/) ([código](https://github.com/ariwdev09/rooftop-164-demo)) | Propuesta con carta y reservas | JavaScript |
-| [Pollería San Miguel](https://ariwdev09.github.io/polleria-san-miguel-demo/) ([código](https://github.com/ariwdev09/polleria-san-miguel-demo)) | Propuesta con carta y pedido por WhatsApp | JavaScript |
+- Medalla de plata nacional en la ONEM 2023, nivel 1, categoría Alfa ([resultados del Minedu](https://www.minedu.gob.pe/onem/pdf/2023/resultados-actual-onem-2023.pdf)).
+- Finalista de Samsung Solve for Tomorrow 2026 con ParaBot, en equipo ([nota de Andina](https://andina.pe/agencia/noticia-conoce-a-los-cinco-equipos-escolares-finalistas-concurso-innovacion-tecnologica-1097643.aspx)).
+- Medalla de plata regional en el I CONEMATE 2023, sede Junín ([resultados](https://grupo-mate.com/i-conemate-2-junin-2s/)).
 
-Las propuestas de diseño no son los sitios oficiales de esos negocios.
-
-## Otros proyectos
+## Proyectos
 
 | Proyecto | Qué hace | Hecho con |
 |---|---|---|
-| [ParaBot](https://ariwdev09.github.io/parabot-app/) ([código](https://github.com/ariwdev09/parabot-app)) | App que controla un robot para deporte adaptado. En equipo, finalista de Samsung Solve for Tomorrow 2026 | Arduino, Bluetooth, JavaScript |
-| [Cuentas de casa](https://ariwdev09.github.io/cuentas-casa/) ([código](https://github.com/ariwdev09/cuentas-casa)) | App familiar de gastos que funciona sin internet | JavaScript, Apps Script |
+| [ParaBot](https://ariwdev09.github.io/parabot-app/) ([código](https://github.com/ariwdev09/parabot-app)) | App que controla un robot para deporte adaptado | Arduino, Bluetooth, JavaScript |
+| Nadir | Mi asistente de voz: agenda, repaso y lectura en voz alta | Python, JavaScript, Claude |
+| [Cuentas de casa](https://github.com/ariwdev09/cuentas-casa) | App familiar de gastos que funciona sin internet | JavaScript, Apps Script |
+| [Ninakuru](https://ninakuru.github.io/) | Mi taller de páginas web para negocios | JavaScript |
+| [Forever Gym](https://forevergymoroya.com) ([código](https://github.com/ariwdev09/pulso-gym-demo)) | Página de un gimnasio y cuenta de socio con su rutina | JavaScript, Supabase |
 
-Trabajo con JavaScript y Python, con ayuda de Claude.
+Programo con ayuda de Claude: yo decido, pruebo y respondo por el resultado.
